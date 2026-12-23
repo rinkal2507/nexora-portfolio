@@ -1,0 +1,144 @@
+
+.register-section {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  background: #f4f8ff;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 1050px;
+  display: flex;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 50, 120, 0.1);
+}
+
+.register-left {
+  width: 42%;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #1769e0, #073b91);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-left h2 {
+  font-size: 30px;
+  margin-bottom: 65px;
+}
+
+.register-left h2 span {
+  color: #a9d4ff;
+}
+
+.register-left h1 {
+  font-size: 32px;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.register-left p {
+  line-height: 1.7;
+  color: #e0ecff;
+}
+
+.register-right {
+  width: 58%;
+  padding: 45px 55px;
+}
+
+.register-right h2 {
+  color: #142b4d;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.register-right > p {
+  color: #718096;
+  margin-bottom: 25px;
+}
+
+.register-field {
+  margin-bottom: 17px;
+}
+
+.register-field label {
+  display: block;
+  color: #263b59;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-field input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d5dfed;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.register-field input:focus {
+  border-color: #1769e0;
+  box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.1);
+}
+
+.register-submit {
+  width: 100%;
+  padding: 14px;
+  background: #1769e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.register-submit:hover {
+  background: #0c4fb4;
+}
+
+.register-login-text {
+  text-align: center;
+  margin-top: 22px;
+  color: #718096;
+}
+
+.register-login-text a {
+  color: #1769e0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+  }
+
+  .register-left,
+  .register-right {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .register-left {
+    padding: 35px 25px;
+  }
+
+  .register-left h2 {
+    margin-bottom: 25px;
+  }
+
+  .register-right {
+    padding: 35px 25px;
+  }
+}
